@@ -1,0 +1,17 @@
+[server]
+enableStaticServing = true
+address = "localhost"
+maxUploadSize = 8
+
+[theme]
+base = "light"
+primaryColor = "#013a13"
+backgroundColor = "#ebffe5"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#0c200d"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

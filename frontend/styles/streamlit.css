@@ -1,0 +1,74 @@
+@font-face{font-family:'Plus Jakarta Sans';font-weight:400;src:url(app/static/jakarta-400.woff2) format('woff2')}
+@font-face{font-family:'Plus Jakarta Sans';font-weight:500;src:url(app/static/jakarta-500.woff2) format('woff2')}
+@font-face{font-family:'Plus Jakarta Sans';font-weight:600;src:url(app/static/jakarta-600.woff2) format('woff2')}
+@font-face{font-family:'Plus Jakarta Sans';font-weight:700;src:url(app/static/jakarta-700.woff2) format('woff2')}
+@font-face{font-family:'Plus Jakarta Sans';font-weight:800;src:url(app/static/jakarta-800.woff2) format('woff2')}
+@font-face{font-family:'Material Symbols Outlined';font-weight:100 700;src:url(app/static/material-symbols-outlined.woff2) format('woff2')}
+.material-symbols-outlined{font-family:'Material Symbols Outlined';font-style:normal;line-height:1;text-transform:none;letter-spacing:normal;display:inline-block;white-space:nowrap;font-feature-settings:'liga'}
+
+/* base */
+.stApp,.stApp p,.stApp label,.stApp input,.stApp textarea,.stApp button,.stApp h1,.stApp h2,.stApp h3,.stApp h4{font-family:'Plus Jakarta Sans',system-ui,sans-serif}
+.stApp{background:#ebffe5}
+:where(.ff *){margin:0;padding:0;box-sizing:border-box;border:0 solid}
+.ff{color:#0c200d;font-family:'Plus Jakarta Sans',system-ui,sans-serif;line-height:1.5}
+.ff :is(h1,h2,h3,h4,p){font-size:inherit;font-weight:inherit;line-height:inherit;margin:0;padding:0;letter-spacing:normal;font-family:inherit;color:inherit}
+.ff h1 a,.ff h2 a,.ff h3 a{display:none}
+.ff a{text-decoration:none;color:inherit;cursor:pointer}
+[data-testid="stHeader"]{background:transparent;pointer-events:none}
+[data-testid="stHeader"] button{pointer-events:auto}
+[data-testid="stMainBlockContainer"]{max-width:80rem;padding:1.25rem 3rem 5rem}
+[data-testid="stElementContainer"]:has(style){display:none}
+
+/* sidebar */
+[data-testid="stSidebar"]{background:#fff;min-width:18rem!important;max-width:18rem!important;box-shadow:0 1px 12px rgba(0,0,0,.05)}
+[data-testid="stSidebar"] [data-testid="stVerticalBlock"]{gap:.25rem}
+[data-testid="stSidebar"] [class*="st-key-nav_"] button{width:100%;justify-content:flex-start;border:0;background:transparent;border-radius:999px;padding:.6rem 1rem;color:#414940}
+[data-testid="stSidebar"] [class*="st-key-nav_"] button>div{justify-content:flex-start;width:100%}
+[data-testid="stSidebar"] [class*="st-key-nav_"] button p{font-weight:600;font-size:.9rem}
+[data-testid="stSidebar"] [class*="st-key-nav_"] button [data-testid="stIconMaterial"]{color:#006e1c;margin-right:.5rem}
+[data-testid="stSidebar"] [class*="st-key-nav_"] button:hover{background:#e1fbdc;color:#013a13}
+[data-testid="stSidebar"] [class*="st-key-nav_"] button[kind="primary"]{background:#1e5128;color:#fff;box-shadow:0 3px 8px rgba(1,58,19,.2)}
+[data-testid="stSidebar"] [class*="st-key-nav_"] button[kind="primary"] [data-testid="stIconMaterial"]{color:#fff}
+.st-key-nav_packaged button::after,.st-key-nav_alerts button::after,.st-key-nav_recipes button::after,.st-key-nav_buddy button::after{margin-left:auto;font-size:10px;font-weight:800;background:#91f78e;color:#00731e;border-radius:999px;padding:1px 8px}
+.st-key-nav_packaged button::after{content:"OCR"}.st-key-nav_alerts button::after{content:"ALERTS"}.st-key-nav_recipes button::after{content:"NEW"}.st-key-nav_buddy button::after{content:"AI"}
+
+/* buttons and inputs */
+.stButton button,.stFormSubmitButton button,.stDownloadButton button,.stLinkButton a{border-radius:999px;border:1px solid #d0e9cb;background:#e1fbdc;color:#013a13;min-height:2.6rem}
+.stButton button p,.stFormSubmitButton button p,.stLinkButton a p{font-weight:700;font-size:.8rem}
+.stButton button:hover,.stFormSubmitButton button:hover,.stLinkButton a:hover{border-color:#006e1c;color:#013a13}
+.stButton button[kind="primary"],.stFormSubmitButton button[kind="primaryFormSubmit"]{background:#013a13;border-color:#013a13;color:#fff}
+.stButton button[kind="primary"]:hover,.stFormSubmitButton button[kind="primaryFormSubmit"]:hover{background:#1e5128;color:#fff}
+[data-testid="stSidebar"] [class*="st-key-nav_"] button{border:0}
+[data-baseweb="input"],[data-baseweb="select"]>div,[data-baseweb="textarea"]{border-radius:.9rem!important;background:#eefeea!important;border-color:#d0e9cb!important}
+[data-baseweb="input"] input,[data-baseweb="input"]>div{background:transparent!important}
+[data-testid="stWidgetLabel"] p{font-size:.75rem;font-weight:700}
+
+/* cards */
+[class*="st-key-card_"],[data-testid="stForm"]{background:#fff;border-radius:1.5rem;padding:1.25rem;border:1px solid rgba(0,110,28,.18);box-shadow:0 4px 20px -2px rgba(1,58,19,.05),0 0 16px 1px rgba(145,247,142,.28)}
+[data-testid="stForm"] [data-testid="stForm"],[class*="st-key-card_"] [data-testid="stForm"]{box-shadow:none;border:0;padding:0}
+[data-testid="stFileUploaderDropzone"]{background:#f3fef0;border:2px dashed #9cd49e;border-radius:1.25rem;min-height:9rem}
+[data-testid="stCameraInput"] video,[data-testid="stCameraInput"] img{border-radius:1.25rem}
+[data-baseweb="tab-list"]{gap:.5rem}
+[data-baseweb="tab"]{border-radius:999px;padding:0 1rem;background:#e1fbdc}
+[data-baseweb="tab"][aria-selected="true"]{background:#91f78e}
+[data-baseweb="tab-highlight"],[data-baseweb="tab-border"]{display:none}
+[data-testid="stChatMessage"]{background:#e1fbdc;border-radius:1.25rem}
+
+/* floating FreshoBuddy */
+.st-key-buddy_fab{position:fixed;right:1.75rem;bottom:1.75rem;z-index:999;width:4.25rem!important}
+.st-key-buddy_fab button{width:4.25rem;height:4.25rem;border:0;background:url(app/static/mascot.svg) center/contain no-repeat;filter:drop-shadow(0 6px 10px rgba(1,58,19,.25))}
+.st-key-buddy_fab button p{font-size:0}
+.st-key-buddy_fab button:hover{transform:translateY(-4px) scale(1.05)}
+
+/* login / register */
+.st-key-auth_shell{background:#fff;border-radius:1.5rem;overflow:hidden;box-shadow:0 12px 40px rgba(1,58,19,.14);margin-top:4vh}
+.st-key-auth_shell [data-testid="stHorizontalBlock"]{gap:0;align-items:stretch}
+.st-key-auth_form{padding:2rem 3rem}
+.st-key-auth_form [data-testid="stForm"]{box-shadow:none;border:0;padding:0}
+
+/* dashboard hero buttons */
+.st-key-hero{background:#013a13;border-radius:1.5rem;padding:2.25rem 2.5rem;box-shadow:0 8px 24px rgba(1,58,19,.18)}
+.st-key-hero .ff{color:#fff}
+.st-key-hero .stButton button{background:rgba(255,255,255,.14);border:0;color:#fff;padding:0 1.5rem}
+.st-key-hero .stButton button[kind="primary"]{background:#006e1c}
+@media(max-width:700px){[data-testid="stMainBlockContainer"]{padding:1rem}.st-key-auth_form{padding:1.25rem}.auth-brand{display:none}}

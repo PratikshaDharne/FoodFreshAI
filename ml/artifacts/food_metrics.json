@@ -1,0 +1,75 @@
+{
+  "framework": "PyTorch 2.16.0",
+  "architecture": "ResNet-18 (transfer learning)",
+  "classes": [
+    "Apple",
+    "Avocado",
+    "Banana",
+    "Carrot",
+    "Cauliflower",
+    "Cherry",
+    "Corn",
+    "Cucumber",
+    "Eggplant",
+    "Grape",
+    "Guava",
+    "Kiwi",
+    "Lemon",
+    "Mango",
+    "Mushroom",
+    "Onion",
+    "Orange",
+    "Papaya",
+    "Peach",
+    "Pear",
+    "Pepper",
+    "Pineapple",
+    "Plum",
+    "Pomegranate",
+    "Potato",
+    "Strawberry",
+    "Tomato",
+    "Watermelon"
+  ],
+  "split": {
+    "train": 12455,
+    "val": 2172
+  },
+  "validation": {
+    "epoch": 4,
+    "train_loss": 0.5707364644452971,
+    "samples": 2172,
+    "accuracy": 0.9534990787506104,
+    "macro_f1": 0.9552479386329651
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.360006535771093,
+      "samples": 2172,
+      "accuracy": 0.8862799406051636,
+      "macro_f1": 0.8795302510261536
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.6911533397730456,
+      "samples": 2172,
+      "accuracy": 0.9295580387115479,
+      "macro_f1": 0.929432213306427
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.5992713550208133,
+      "samples": 2172,
+      "accuracy": 0.9456722140312195,
+      "macro_f1": 0.9476780295372009
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.5707364644452971,
+      "samples": 2172,
+      "accuracy": 0.9534990787506104,
+      "macro_f1": 0.9552479386329651
+    }
+  ]
+}
